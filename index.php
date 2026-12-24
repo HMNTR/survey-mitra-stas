@@ -94,7 +94,7 @@ if (isset($_GET['terkirim'])) { ?>
 
 <div class="logo">
 <?php foreach (['logo-telkom-university.png' => 'Telkom University', 'logo-stasrg.png' => 'STAS-RG'] as $berkas => $nama):
-    if (is_file(__DIR__ . '/' . $berkas)): ?><img src="<?= $berkas ?>" alt="<?= $nama ?>">
+    if (is_file(__DIR__ . '/' . $berkas)): ?><img src="<?= $berkas ?>?v=<?= filemtime(__DIR__ . '/' . $berkas) ?>" alt="<?= $nama ?>">
 <?php endif; endforeach ?></div>
 <header><p class="unit"><?= e(INSTITUSI) ?></p>
 <h1>Formulir Kepuasan Mitra Industri dan Masyarakat</h1>
