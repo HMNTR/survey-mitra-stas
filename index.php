@@ -93,7 +93,7 @@ if (isset($_GET['terkirim'])) { ?>
 <?php kaki(); exit; } ?>
 
 <div class="logo">
-<?php foreach (['logo-telkom-university.png' => 'Telkom University', 'logo-stasrg.png' => 'STAS-RG'] as $berkas => $nama):
+<?php foreach (['logo-stasrg.png' => 'STAS-RG', 'logo-telkom-university.png' => 'Telkom University'] as $berkas => $nama):
     if (is_file(__DIR__ . '/' . $berkas)): ?><img src="<?= $berkas ?>?v=<?= filemtime(__DIR__ . '/' . $berkas) ?>" alt="<?= $nama ?>">
 <?php endif; endforeach ?></div>
 <header><p class="unit"><?= e(INSTITUSI) ?></p>
