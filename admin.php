@@ -93,6 +93,7 @@ kepala('Rekap Kepuasan Mitra'); ?>
 <select name="layanan" onchange="this.form.submit()"><option value="">Semua layanan</option>
 <?php foreach (JENIS_LAYANAN as $l): ?><option<?= $l === $layanan ? ' selected' : '' ?>><?= e($l) ?></option><?php endforeach ?></select></label>
 <noscript><button class="kecil">Tampilkan</button></noscript>
+<a href="kelola.php">Kelola data</a>
 <a href="rekap.php">Rekap publik</a>
 <a href="?<?= e(http_build_query(['csv' => 1, 'layanan' => $layanan])) ?>">Unduh CSV</a></form>
 
