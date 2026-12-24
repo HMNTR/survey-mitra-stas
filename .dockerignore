@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.example
+.DS_Store
+README.md
+BACA_SAYA.txt
+docker-compose.yml
+Dockerfile
+data/*.sqlite
+data/*.sqlite-*

@@ -1,0 +1,36 @@
+FORMULIR KEPUASAN MITRA (PHP + DATABASE)
+Kebutuhan: PHP 7.4 atau lebih baru dengan ekstensi PDO SQLite atau PDO MySQL.
+
+MENJALANKAN DI XAMPP
+1. Salin folder kepuasan-mitra ke C:\xampp\htdocs\
+2. Buka config.php, ganti INSTITUSI dan ADMIN_PASSWORD.
+3. Nyalakan Apache.
+4. Formulir : http://localhost/kepuasan-mitra/
+   Admin    : http://localhost/kepuasan-mitra/admin.php
+   Rekap    : http://localhost/kepuasan-mitra/rekap.php (publik, tanpa login)
+
+DATABASE
+Bawaan memakai SQLite. File data/kepuasan.sqlite dan tabelnya dibuat otomatis.
+Jika muncul galat "could not find driver", aktifkan extension=pdo_sqlite di php.ini, lalu ulangi Apache.
+
+Untuk MySQL: buat database kosong bernama kepuasan_mitra di phpMyAdmin,
+lalu ubah DB_JENIS menjadi 'mysql' dan isi DB_USER serta DB_PASS di config.php.
+Tabel dibuat otomatis.
+
+SAAT DIPASANG DI HOSTING
+- Gunakan HTTPS, karena formulir memuat nama dan kontak mitra.
+- Folder data harus bisa ditulis oleh server web.
+- Pastikan alamat /data/kepuasan.sqlite TIDAK bisa dibuka dari browser.
+  File .htaccess hanya berlaku di Apache. Untuk Nginx, blokir folder data
+  di pengaturan server atau pakai MySQL.
+- Cadangkan database secara berkala.
+
+TABEL
+respons : satu baris per formulir (identitas, layanan, umpan balik)
+nilai   : satu baris per pernyataan (1-4; NULL = tidak berlaku)
+tanda_tangan : gambar tanda tangan per formulir (PNG)
+
+TANDA TANGAN
+Mitra menggores tanda tangan di layar. Wajib atau tidaknya diatur lewat TTD_WAJIB di config.php.
+Untuk mencetak: admin.php > klik nama mitra > Cetak / simpan PDF.
+Ini gambar tanda tangan, bukan tanda tangan elektronik tersertifikasi.

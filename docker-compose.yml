@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: kepuasan-mitra
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/var/www/html/data
