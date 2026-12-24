@@ -3,6 +3,7 @@ services:
     build: .
     container_name: kepuasan-mitra
     restart: unless-stopped
+    network_mode: bridge
     ports:
       - "${APP_PORT:-9898}:80"
     env_file:
