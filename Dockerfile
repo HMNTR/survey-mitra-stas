@@ -9,7 +9,7 @@ RUN chmod +x /usr/local/bin/entrypoint.sh
 
 WORKDIR /var/www/html
 
-COPY index.php admin.php rekap.php db.php config.php style.css ttd.js ./
+COPY index.php admin.php rekap.php db.php config.php style.css ttd.js logo-*.png ./
 COPY data/.htaccess ./data/.htaccess
 
 EXPOSE 80

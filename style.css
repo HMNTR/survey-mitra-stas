@@ -45,3 +45,7 @@ button.polos{margin:0;padding:6px 0;background:none;color:#0b5c55;text-decoratio
 .gambar-ttd{display:block;width:260px;max-width:100%}
 .cetak{display:none}
 @media print{@page{size:A4;margin:14mm}body{background:#fff;font-size:10.5pt;line-height:1.35}main{max-width:none;padding:0}.layar{display:none}.cetak{display:block}section{border:0;padding:0;margin:0 0 12px}h1{font-size:14pt;margin:0}h2{font-size:12pt;margin:0 0 4px}table{font-size:10pt}th,td{padding:3px 6px}tr,.utuh{break-inside:avoid}.gambar-ttd{width:200px}}
+.logo{display:flex;align-items:center;justify-content:space-between;gap:24px;background:#fff;border:1px solid #d5dfdd;border-radius:8px;padding:16px 22px;margin-bottom:18px}
+.logo img{display:block;max-width:44%;max-height:64px;width:auto;height:auto;object-fit:contain}
+.logo img[src*=stasrg]{max-height:38px}
+@media(max-width:600px){.logo{padding:14px;gap:16px}}

@@ -92,6 +92,10 @@ if (isset($_GET['terkirim'])) { ?>
 <p><a href="index.php">Isi formulir untuk kegiatan lain</a></p></section>
 <?php kaki(); exit; } ?>
 
+<div class="logo">
+<?php foreach (['logo-telkom-university.png' => 'Telkom University', 'logo-stasrg.png' => 'STAS-RG'] as $berkas => $nama):
+    if (is_file(__DIR__ . '/' . $berkas)): ?><img src="<?= $berkas ?>" alt="<?= $nama ?>">
+<?php endif; endforeach ?></div>
 <header><p class="unit"><?= e(INSTITUSI) ?></p>
 <h1>Formulir Kepuasan Mitra Industri dan Masyarakat</h1>
 <p>Bapak/Ibu mitra yang terhormat, mohon kesediaannya menilai layanan yang telah kami berikan. Jawaban digunakan
