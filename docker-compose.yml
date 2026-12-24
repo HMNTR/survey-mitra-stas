@@ -4,7 +4,7 @@ services:
     container_name: kepuasan-mitra
     restart: unless-stopped
     ports:
-      - "${APP_PORT:-8080}:80"
+      - "${APP_PORT:-9898}:80"
     env_file:
       - path: .env
         required: false
